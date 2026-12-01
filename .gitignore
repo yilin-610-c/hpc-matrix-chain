@@ -1,0 +1,23 @@
+# Build products and generated inputs/results belong outside a source release.
+**/build/
+**/__pycache__/
+*.py[cod]
+*.o
+*.so
+*.a
+*.tmp
+*.log
+*.out
+*.err
+*.csv
+*.jsonl
+*.bin
+*.dsaa3032mat
+openmp/chain_omp
+mpi/chain_mpi
+mpi/test_kernel_smoke
+mpi/test_kernel_simd
+**/example/
+**/results/
+.venv/
+.DS_Store
